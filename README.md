@@ -241,5 +241,6 @@ The project is pre-configured with realistic demo data, Unsplash placeholders, a
 ## 🤝 Maintenance & Credits
 
 - **Club**: ShutterScape — Photography Club of Girijananda Chowdhury University (GCU)
-- **Web Platform Engineered & Maintained by**: [Codénix (GCU Coding Club)](https://codingclub.gcuniversity.ac.in)
+- **Web Platform Engineered & Maintained by**: @chinmoykk3
+- 
 - **License**: MIT
